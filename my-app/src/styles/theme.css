@@ -1,0 +1,35 @@
+:root {
+  --primary: #00d4ff;
+  --bg-dark: #1a1a2e;
+  --bg-card: #0f3460;
+  --text-light: #e0e0e0;
+  --text-muted: #888;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  background: var(--primary);
+  color: var(--bg-dark);
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background: #00b8e6;
+}

@@ -1,0 +1,22 @@
+.mood-selector {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.mood-btn {
+  padding: 10px 20px;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.mood-btn:hover,
+.mood-btn.active {
+  background: var(--primary);
+  color: var(--bg-dark);
+}

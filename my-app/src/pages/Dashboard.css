@@ -1,0 +1,19 @@
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+}
+
+.themes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.theme-tag {
+  background: var(--primary);
+  color: var(--bg-dark);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}

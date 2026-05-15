@@ -1,0 +1,19 @@
+.thought-card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 4px solid var(--primary);
+}
+
+.thought-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--primary);
+}
+
+.thought-content {
+  line-height: 1.6;
+}

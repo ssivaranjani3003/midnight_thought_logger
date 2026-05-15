@@ -1,0 +1,114 @@
+.progress-section {
+  text-align: center;
+}
+
+.progress-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  height: 20px;
+  background: var(--bg-dark);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.5s;
+}
+
+.goals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.goal-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: var(--bg-card);
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+.goal-item.completed {
+  opacity: 0.6;
+}
+
+.goal-item.completed .goal-title {
+  text-decoration: line-through;
+}
+
+.goal-checkbox {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.goal-title {
+  flex: 1;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+  flex-shrink: 0;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .goal-item {
+    padding: 12px;
+    gap: 12px;
+  }
+  
+  .goal-checkbox {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .goal-title {
+    font-size: 14px;
+  }
+  
+  .delete-btn {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .goal-item {
+    padding: 10px;
+    gap: 10px;
+  }
+  
+  .goal-checkbox {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .goal-title {
+    font-size: 13px;
+  }
+  
+  .delete-btn {
+    font-size: 16px;
+  }
+}

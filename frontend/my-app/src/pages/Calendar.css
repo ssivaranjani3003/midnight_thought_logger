@@ -1,0 +1,156 @@
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.calendar-day-label {
+  text-align: center;
+  color: var(--primary);
+  font-weight: bold;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.calendar-day:hover {
+  transform: scale(1.1);
+}
+
+.calendar-day.empty {
+  background: transparent;
+}
+
+.day-number {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.day-count {
+  font-size: 10px;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.intensity-0 {
+  background: var(--bg-dark);
+}
+
+.intensity-1 {
+  background: rgba(0, 212, 255, 0.2);
+}
+
+.intensity-2 {
+  background: rgba(0, 212, 255, 0.4);
+}
+
+.intensity-3 {
+  background: rgba(0, 212, 255, 0.6);
+}
+
+.intensity-4 {
+  background: rgba(0, 212, 255, 0.9);
+}
+
+.calendar-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .calendar-header h2 {
+    font-size: 1.2em;
+  }
+  
+  .calendar-grid {
+    gap: 5px;
+  }
+  
+  .calendar-day-label {
+    padding: 5px;
+    font-size: 12px;
+  }
+  
+  .day-number {
+    font-size: 12px;
+  }
+  
+  .day-count {
+    font-size: 8px;
+  }
+  
+  .legend-item {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendar-header {
+    margin-bottom: 15px;
+  }
+  
+  .calendar-header h2 {
+    font-size: 1em;
+  }
+  
+  .calendar-grid {
+    gap: 3px;
+  }
+  
+  .calendar-day-label {
+    padding: 3px;
+    font-size: 10px;
+  }
+  
+  .day-number {
+    font-size: 10px;
+  }
+  
+  .day-count {
+    font-size: 7px;
+  }
+  
+  .calendar-day {
+    border-radius: 4px;
+  }
+  
+  .legend-item {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .calendar-legend {
+    font-size: 12px;
+  }
+}

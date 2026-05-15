@@ -1,0 +1,53 @@
+.thought-card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 4px solid var(--primary);
+}
+
+.thought-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--primary);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thought-content {
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+@media (max-width: 768px) {
+  .thought-card {
+    padding: 15px;
+  }
+  
+  .thought-header {
+    font-size: 12px;
+    gap: 8px;
+  }
+  
+  .thought-content {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .thought-card {
+    padding: 12px;
+  }
+  
+  .thought-header {
+    font-size: 11px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .thought-content {
+    font-size: 13px;
+  }
+}

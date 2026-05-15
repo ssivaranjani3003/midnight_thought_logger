@@ -1,0 +1,22 @@
+.card h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: var(--bg-dark);
+  color: var(--text-light);
+  font-size: 16px;
+  resize: vertical;
+  min-height: 150px;
+  margin-bottom: 15px;
+  font-family: inherit;
+}
+
+.btn-primary {
+  width: 100%;
+}

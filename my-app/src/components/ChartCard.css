@@ -1,0 +1,14 @@
+.chart-card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.chart-card h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+.chart-content {
+  min-height: 200px;
+}
